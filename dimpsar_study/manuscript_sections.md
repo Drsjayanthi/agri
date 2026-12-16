@@ -18,7 +18,7 @@ Five ImageNet-pretrained convolutional and transformer architectures were fine-t
 
 ### 2.4 Baseline and ablations
 
-A classical baseline used handcrafted features with logistic regression. EfficientNet-B0 was used for ablations: no pretraining, frozen backbone, no augmentation, no class weights, and 128-pixel input. Each setting used five seeds.
+A classical baseline used handcrafted colour, shape and texture features (computed on images resized to 256 × 256, with leaf pixels found by an Otsu threshold on saturation), standardised and fed to multinomial logistic regression whose regularisation strength was tuned on the validation split. EfficientNet-B0 was used for ablations: no pretraining, frozen backbone, no augmentation, no class weights, and 128-pixel input. Each setting used five seeds.
 
 ### 2.5 Evaluation
 
@@ -34,7 +34,7 @@ We quantified the effect of near-duplicates on the test score in three ways. (a)
 
 Of 6,900 files, 41 were exact duplicates and 240 groups contained more than one image (514 images in total, largest group 5 images). The grouped split keeps near-duplicates out of the test set's training overlap and gives the lower estimate. Under the naive split, the same EfficientNet-B0 models reached a higher mean test accuracy: 0.9913 against 0.9799 for the grouped split, a mean difference of 1.15 percentage points (SD 0.4 points across five seeds). The bootstrap interval excluded zero for four of five seeds; for seed 3 it crossed zero (difference 0.5 points, interval −0.3 to 1.3 points).
 
-The pre-registered paired analysis gave a mean twin contrast of 1.75 points (SD 0.83 points across seeds). The interval excluded zero for two of five seeds. The observational contrast on the naive test set, comparing twin images with non-twin images, was 0.7 points on average, and its intervals crossed zero for every seed. The twin contrast had the same sign at all three threshold settings: 1.75 points at (2, 4) and (4, 8), and 1.72 points at (6, 10).
+The pre-registered paired analysis gave a mean twin contrast of 1.75 points (SD 0.83 points across seeds). The interval excluded zero for two of five seeds. The observational contrast on the naive test set, comparing twin images with non-twin images, was 0.7 points on average, and its interval excluded zero for one of five seeds (seed 1). The twin contrast had the same sign at all three threshold settings: 1.75 points at (2, 4) and (4, 8), and 1.72 points at (6, 10).
 
 ### 3.2 Model performance
 
@@ -69,7 +69,7 @@ Pretraining and backbone adaptation matter most. Removing augmentation or class 
 
 ### 3.4 Calibration
 
-Before scaling, the models were poorly calibrated (ECE between 0.108 and 0.163). Temperature scaling reduced ECE to between 0.008 and 0.014 for every model. Fitted temperatures ranged from 0.44 (MobileNetV3-Large) to 0.62 (ConvNeXt-Tiny). Negative log-likelihood also fell for every model (for example, ResNet-50 from 0.175 to 0.055).
+Before scaling, the models were poorly calibrated (mean ECE across seeds between 0.108 and 0.163 by model). Temperature scaling reduced mean ECE to between 0.008 and 0.014 for every model. Fitted temperatures ranged from 0.44 (MobileNetV3-Large) to 0.62 (ConvNeXt-Tiny). Negative log-likelihood also fell for every model (for example, ResNet-50 from 0.175 to 0.055).
 
 ## 4. Discussion and limitations
 
