@@ -1,0 +1,24 @@
+# Python and notebook caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Model weights and run outputs (large; not published)
+*.pt
+*.pth
+*.npz
+outputs/
+runs/
+
+# Dataset images (DIMPSAR is cited by DOI, not redistributed)
+data/
+*.jpg
+*.jpeg
+*.JPG
+*.png.tmp
+
+# Credentials and local settings
+.env
+*.key
+*secret*

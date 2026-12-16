@@ -1,0 +1,10 @@
+# Install torch and torchvision separately with the CUDA index that matches your driver (see README.md).
+# Pin the exact versions you use by running `pip freeze > env_freeze.txt` after installation.
+numpy>=1.26
+pandas>=2.1
+pillow>=10.0
+scipy>=1.11
+scikit-learn>=1.3
+opencv-python-headless>=4.8        # baseline_handcrafted.py (hand-crafted features)
+pytest>=7.4
+pillow-heif>=0.16                  # optional: only if MediLeaf-23 contains HEIC files

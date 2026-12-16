@@ -1,0 +1,4 @@
+dhash_max,phash_max,twin_source,twin_images,status,n_seeds,effect_mean,effect_sd,seeds_ci_excluding_zero,sign_consistent_all_seeds
+2,4,recomputed,700,ok,5,0.017496120492925607,0.008299804157751048,2,True
+4,8,frozen (splits.csv),700,ok,5,0.017496120492925607,0.008299804157751048,2,True
+6,10,recomputed,715,ok,5,0.017174637443093818,0.008750917871895652,2,True

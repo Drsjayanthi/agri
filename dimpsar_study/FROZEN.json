@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-12-16T08:09:14+00:00",
+  "files": {
+    "PREREGISTRATION.md": "ea5b8cdda791f03f85ff505a490adb2c67ffef79756a45871869466d4bf0e2ed",
+    "config.py": "21853f6a97775670c21bb45008ca0a518b60f917c6cefca77fbb578c02645092",
+    "common.py": "bc76872f2dc613519ad0d9a47fa670a22c43c10f7f4162504c20d43e86d425bd",
+    "stats.py": "69efe8b255298a084e899e6a55f7c5557bad7aea5fdcef8660ae9038990eaedf",
+    "prepare_data.py": "a1bbc89c8aaa0cea4e32af7e6e2bce5887fbe6e177a9de4dc66fcc31f8db92de",
+    "train.py": "e501c3ebbff9df26385d348f0e3df5d1cf0ca0a97d76a9e05b4916d8cf1e2446",
+    "predict_cross.py": "8c639e081bbd9484d82587755c158bd00201a392de64ecefe7a315d7e6c2156f",
+    "baseline_handcrafted.py": "e97f9665c23238912050ced86c3f20d62c5111944ee7529ce995d994b2a3cfa1",
+    "threshold_sensitivity.py": "03d5abe0a4a2757ec70b29d5a8abee6d5809c221fdbb303de7e565864473acb9",
+    "evaluate.py": "942fe67f3ac266d2f38c05eeaf0dd3ed3bb74fe8c64edd57f1a6bfc55b19fd5f",
+    "evaluate_extra.py": "71430818472cdbf231c3e29ea1be2af4cd146f15be7cd86009035f01cced08b5",
+    "run_study.py": "718d4fddcfaf7516b050e1ef171aa540844a33bbd9510203d6f88e6b0e3bd4f1",
+    "freeze.py": "f2d7f9e10a080116012cd1036200dc3d597fdbc6d61b40936da9e96a4fab3cc3"
+  },
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "pillow": "13.0.0",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121"
+  }
+}
